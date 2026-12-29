@@ -54,7 +54,6 @@ The top module takes two inputs: `clk` and `resetn` (synchronous, active low).
 
 ## Current limitations
 
-- `alu.sv` contains two definitions of the `alu` module. Delete one before compiling.
 - There is no testbench yet, and no program loader: reset clears instruction memory to zeros. To run a program, write it into `im1.memory` from a testbench after reset, or add a `$readmemh` call.
 - Other instructions that share a supported opcode are not rejected; they run as something else. For example, every immediate instruction behaves as `addi`, and every branch as `beq`.
 
